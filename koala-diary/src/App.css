@@ -16,8 +16,13 @@
 }
 
 body {
-  background-color: #ffffff;
-  color: #0C0A0A;
+  background:
+    radial-gradient(
+      rgba(54,4,21,0.02) 1px,
+      transparent 1px
+    );
+
+  background-size: 25px 25px;
 }
 
 .container {
@@ -54,6 +59,7 @@ body {
 }
 
 .hero-content button {
+  
   margin-top: 2rem;
 
   border: none;
@@ -65,6 +71,7 @@ body {
   color: white;
 
   border-radius: 12px;
+  
 
   font-size: 1rem;
 
@@ -138,13 +145,11 @@ body {
 .hero-image img {
   width: 420px;
   max-width: 100%;
-
   animation: floatGirl 4s ease-in-out infinite;
   filter: drop-shadow(0 15px 25px rgba(0,0,0,0.08));
 }
 .navbar {
   position: fixed;
-
   top: 0;
   left: 0;
   width: 100%;
@@ -155,7 +160,11 @@ body {
   justify-content: space-between;
   align-items: center;
 
-  background: white;
+  background: rgba(255,255,255,0.95);
+
+  backdrop-filter: blur(10px);
+
+  border-bottom: 1px solid rgba(0, 0, 0, 0.15);
 
   z-index: 100;
 }
@@ -186,4 +195,21 @@ body {
 }
 .container {
   padding-top: 6rem;
+}
+.logo {
+  font-family: "Holidays Homework";
+  font-size: 4.0rem;
+  padding-bottom: 1.5rem;
+  color: #360415;
+}
+
+.letter {
+  display: inline-block;
+  transition: transform 0.2s ease;
+}
+
+.letter:hover {
+  transform: translateY(-10px);
+    color: #FF659B;
+    transition: all 0.2s ease;
 }
