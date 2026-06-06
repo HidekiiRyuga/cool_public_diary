@@ -99,19 +99,6 @@ body {
     width: 280px;
   }
 }
-@keyframes floatGirl {
-  0% {
-    transform: translateY(0px);
-  }
-
-  50% {
-    transform: translateY(-5px);
-  }
-
-  100% {
-    transform: translateY(0px);
-  }
-}
 
 
 @keyframes floatGirl {
@@ -212,4 +199,205 @@ body {
   transform: translateY(-10px);
     color: #FF659B;
     transition: all 0.2s ease;
+}
+.diary-page {
+  max-width: 800px;
+
+  margin: 120px auto;
+
+  padding: 2rem;
+}
+.entry {
+  position: relative;
+  padding-left: 120px;
+  padding-right: 80px;
+
+  max-width: 1000px;
+}
+.entry-date {
+  font-family: "Kindergarten";
+
+  color: #FF659B;
+
+  font-size: 1.5rem;
+
+  margin-bottom: 1rem;
+}
+.entry-title {
+  font-family: "Holidays Homework";
+
+  color: #360415;
+  font-size: 1.5rem;
+
+  margin-bottom: 2rem;
+}
+.entry-mood {
+  margin-bottom: 1rem;
+
+  font-size: 1.1rem;
+}
+.entry-content {
+  font-family: "Patrick Hand";
+
+  font-size: 1.4rem;
+
+  line-height: 35px;
+
+  white-space: pre-line;
+}
+.entry-card {
+  position: relative;
+}
+
+.entry-card::before {
+  content: "";
+
+  position: absolute;
+
+  left: 70px;
+  top: 0;
+
+  width: 2px;
+  height: 100%;
+
+  background: rgba(255,101,155,0.25);
+}
+.diary-paper {
+  min-height: 100vh;
+    padding-top: 120px;
+  position: relative;
+
+  background:
+    repeating-linear-gradient(
+      white,
+      white 34px,
+      rgba(54, 4, 21, 0.475) 35px
+    );
+}
+
+.diary-paper::before {
+  content: "";
+
+  position: absolute;
+
+  left: 80px;
+  top: 0;
+
+  width: 2px;
+  height: 100%;
+
+  background: rgba(255,101,155,0.25);
+}
+
+.entry-date {
+  font-family: "Kindergarten";
+
+  color: #FF659B;
+
+  font-size: 1.4rem;
+}
+.margin-note {
+  position: absolute;
+
+  left: 10px;
+
+  top: 220px;
+
+  width: 80px;
+
+  color: #FF659B;
+
+  font-family: "Kindergarten";
+
+  font-size: 1rem;
+
+  transform: rotate(-8deg);
+}
+.doodle {
+ width: 220px;
+
+  margin-left: 340px;
+
+  transform: rotate(-4deg);
+
+  transition: 0.3s ease;
+}
+.doodle:hover {
+  transform:
+    rotate(-4deg)
+    scale(1.05);
+    transition: all 1s ease;
+}
+.speech-bubble {
+  border: none;
+  background: transparent;
+}
+.arrow-note {
+  font-family: "Kindergarten";
+
+  color: #FF659B;
+
+  margin-top: 20px;
+
+  transform: rotate(-2deg);
+}
+.entry-divider {
+  text-align: center;
+
+  margin: 4rem 0;
+
+  font-family: "Kindergarten";
+
+  color: #FF659B;
+}
+.story-section {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: flex-start;
+
+  gap: 3rem;
+
+  margin-top: 2rem;
+}
+.story-text {
+  flex: 1;
+}
+
+.story-text p {
+  font-family: "Patrick Hand";
+
+  font-size: 1.4rem;
+
+  line-height: 2.2rem;
+
+  margin-bottom: 0.8rem;
+}
+.story-doodle {
+  width: 0px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  flex-shrink: 0;
+}
+.doodle {
+  margin-right: 230px;
+  width: 250px;
+}
+.speech-bubble {
+  margin-top: -20px;
+  margin-left: -200px;
+
+  font-family: "Kindergarten";
+
+  color: #360415;
+
+  transform: rotate(-4deg);
+  animation: floatText 4s ease-in-out infinite;
+  filter: drop-shadow(0 15px 25px rgba(0,0,0,0.08));
 }
